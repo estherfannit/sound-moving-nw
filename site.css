@@ -429,3 +429,15 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 .reviews-socials .sm-socials a { color:#fff !important; border-color:rgba(255,255,255,.6) !important; background:transparent !important; }
 .reviews-socials .sm-socials a:hover { background:#f26522 !important; border-color:#f26522 !important; color:#fff !important; }
 .reviews-socials-label { color:#fff !important; }
+
+/* Wordmark on one line, larger */
+.sm-brand span { white-space:nowrap !important; font-size:17px !important; line-height:1.1 !important; letter-spacing:.03em !important; }
+@media (min-width:720px) { .sm-brand span { font-size:21px !important; } }
+@media (min-width:1440px) { .sm-brand span { font-size:19px !important; letter-spacing:.02em !important; } }
+.sm-footer .sm-brand span { font-size:19px !important; }
+
+/* Documents menu */
+.sm-dd-docs .sm-dd-menu a { display:flex; flex-direction:column; gap:2px; }
+.sm-dd-docs .dd-t { font-weight:700; }
+.sm-dd-docs .dd-d { font-size:13px; font-weight:400; line-height:1.35; opacity:.85; }
+@media (min-width:1440px) { .sm-dd-docs .sm-dd-menu { left:auto; right:0; min-width:320px; } }
