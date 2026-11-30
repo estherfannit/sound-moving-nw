@@ -444,3 +444,7 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 
 /* Homepage hero highlights */
 .hero-sub .hero-hl { color:inherit; font-weight:800; }
+
+/* Footer corporate address */
+.sm-footer .sm-corp { margin-top:12px; }
+.sm-footer .sm-corp-label { display:block; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; opacity:.8; margin-bottom:2px; }
