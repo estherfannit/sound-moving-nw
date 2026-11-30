@@ -444,7 +444,3 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 
 /* Homepage hero highlights */
 .hero-sub .hero-hl { color:inherit; font-weight:800; }
-
-/* Homepage section headings match the pricing heading */
-.section-title { font-size:clamp(2rem, 5vw, 2.8rem) !important; font-weight:900 !important; line-height:1.15; }
-.services-section .section-label::after, .how-section .section-label::after, .reviews-section .section-label::after, .whyus-section .section-label::after, .pricing-section .section-label::after, .areas-section .section-label::after { margin-left:auto; margin-right:auto; }
