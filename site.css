@@ -443,4 +443,4 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 @media (min-width:1440px) { .sm-dd-docs .sm-dd-menu { left:auto; right:0; min-width:320px; } }
 
 /* Homepage hero highlights */
-.hero-sub .hero-hl { color:#ff8a3d; font-weight:800; }
+.hero-sub .hero-hl { color:inherit; font-weight:800; }
