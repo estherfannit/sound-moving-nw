@@ -593,3 +593,8 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 .sm-header .sm-brand img.sm-badge { width:auto !important; height:52px !important; }
 @media (min-width:720px) { .sm-header .sm-brand img.sm-badge { height:72px !important; } }
 @media (min-width:1440px) { .sm-header .sm-brand img.sm-badge { height:88px !important; width:auto !important; align-self:center !important; margin-top:0 !important; } .sm-header .sm-brand { align-self:center !important; } }
+
+/* Header wordmark in the logo's lettering style */
+.sm-header .sm-brand .sm-wm-1, .sm-header .sm-brand .sm-wm-2 { font-family:'Saira Condensed', var(--sm-head) !important; font-weight:900 !important; }
+.sm-header .sm-brand .sm-wm-1 { letter-spacing:.035em !important; }
+.sm-header .sm-brand .sm-wm-2 { letter-spacing:.07em !important; }

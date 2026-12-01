@@ -32,8 +32,8 @@
 <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
 
 <!-- Load fonts async to eliminate render-blocking -->
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;900&family=Merriweather:wght@900&family=Open+Sans:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;900&family=Merriweather:wght@900&family=Open+Sans:wght@400;600;700;800&display=swap"></noscript>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Saira+Condensed:wght@800;900&family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;900&family=Merriweather:wght@900&family=Open+Sans:wght@400;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Saira+Condensed:wght@800;900&family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;900&family=Merriweather:wght@900&family=Open+Sans:wght@400;600;700;800&display=swap"></noscript>
 
 <!-- FAQPage structured data -->
 <script type="application/ld+json">
@@ -1607,6 +1607,11 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 .sm-header .sm-brand img.sm-badge { width:auto !important; height:52px !important; }
 @media (min-width:720px) { .sm-header .sm-brand img.sm-badge { height:72px !important; } }
 @media (min-width:1440px) { .sm-header .sm-brand img.sm-badge { height:88px !important; width:auto !important; align-self:center !important; margin-top:0 !important; } .sm-header .sm-brand { align-self:center !important; } }
+
+/* Header wordmark in the logo's lettering style */
+.sm-header .sm-brand .sm-wm-1, .sm-header .sm-brand .sm-wm-2 { font-family:'Saira Condensed', var(--sm-head) !important; font-weight:900 !important; }
+.sm-header .sm-brand .sm-wm-1 { letter-spacing:.035em !important; }
+.sm-header .sm-brand .sm-wm-2 { letter-spacing:.07em !important; }
 .hero-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; }
 @media (min-width: 1024px) { .hero-inner .hero-left { flex: 1 1 0; min-width: 0; } }
 .hero-logo { flex: 0 0 auto; }
