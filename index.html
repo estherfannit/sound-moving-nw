@@ -1504,6 +1504,43 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 
 /* Contact cards: brand-coloured links */
 .hp-cards .hp-card p a { color:#1b2d5b; font-weight:600; text-underline-offset:3px; }
+
+/* Header base line: orange ombre */
+.sm-header { border-bottom:8px solid #f26522 !important; border-image:linear-gradient(90deg, #c63f0b 0%, #f26522 40%, #ff9b45 75%, #ffb866 100%) 1 !important; }
+
+/* Homepage hero: sharper photo, sizing to match the client mockup */
+.hero { background-image:url('images/hero-home-2000.webp') !important; background-position:center 35% !important; }
+@media (max-width:900px) { .hero { background-image:url('images/hero-home-1200.webp') !important; } }
+@media (min-width:1024px) {
+  .hero::before { background:linear-gradient(90deg, rgba(12,27,56,.9) 0%, rgba(12,27,56,.72) 26%, rgba(12,27,56,.18) 50%, rgba(12,27,56,0) 64%) !important; }
+}
+@media (min-width:1280px) {
+  .hero-clean { max-width:700px !important; }
+  .hero h1 { font-size:clamp(3.6rem, 4.6vw, 5rem) !important; line-height:1.04 !important; margin-bottom:28px !important; }
+  .hero h1 .hero-accent { font-size:1.3em; line-height:1; }
+  .hero .hero-sub { font-size:21px !important; line-height:1.6 !important; font-weight:500; max-width:31em !important; margin-bottom:34px !important; }
+  .hero-btns-left a { font-size:20px !important; min-height:60px !important; padding:0 30px !important; border-radius:10px !important; }
+  .hero-panel { max-width:400px !important; padding:30px 30px 26px !important; border-radius:22px !important; }
+  .hero-panel .hp-big { font-size:60px !important; }
+  .hero-panel .hp-top { padding-bottom:16px !important; }
+  .hero-panel .hp-grid { padding:18px 0 !important; row-gap:18px !important; }
+  .hero-panel .hp-grid strong { font-size:42px !important; }
+  .hero-panel .hp-grid span { font-size:17px !important; }
+  .hero-panel .hp-list { gap:12px !important; padding-top:18px !important; margin-bottom:0 !important; }
+  .hero-panel .hp-list li { font-size:20px !important; }
+}
+@media (min-width:1280px) {
+  .hero-panel { max-width:420px !important; }
+  .hero-panel .hp-grid > div { padding:0 12px; }
+  .hero-panel .hp-grid strong { font-size:clamp(32px, 2.3vw, 40px) !important; white-space:nowrap; }
+  .hero-panel .hp-grid span { font-size:16px !important; }
+  .hero-panel .hp-top span:not(.hp-star):not(.hp-big), .hero-panel .hp-top small, .hero-panel .hp-top p { font-size:17px !important; }
+}
+@media (min-width:1280px) { .hero-panel .hp-grid span { white-space:nowrap; font-size:clamp(14px, 1.05vw, 16px) !important; } }
+@media (min-width:1024px) and (max-width:1279px) {
+  .hero h1 { font-size:clamp(3.2rem, 5.2vw, 4rem) !important; line-height:1.05 !important; }
+  .hero h1 .hero-accent { font-size:1.25em; line-height:1; }
+}
 .hero-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; }
 @media (min-width: 1024px) { .hero-inner .hero-left { flex: 1 1 0; min-width: 0; } }
 .hero-logo { flex: 0 0 auto; }
