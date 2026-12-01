@@ -1599,6 +1599,14 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
   #top .hero-panel .hp-sub { white-space:nowrap; }
 }
 @media (max-width:1023px) { #top .hero-panel .hp-grid span { white-space:normal !important; } #top .hero-panel .hp-grid strong { font-size:clamp(22px, 3.6vw, 30px) !important; } }
+
+/* Phone button outline as in the mockup */
+#top.hero .hero-btns-left .btn-secondary { border:1.5px solid rgba(255,255,255,.85) !important; border-radius:16px !important; }
+
+/* Logo: previous sizes (52 / 72 / 88px tall), transparent badge, no overhang */
+.sm-header .sm-brand img.sm-badge { width:auto !important; height:52px !important; }
+@media (min-width:720px) { .sm-header .sm-brand img.sm-badge { height:72px !important; } }
+@media (min-width:1440px) { .sm-header .sm-brand img.sm-badge { height:88px !important; width:auto !important; align-self:center !important; margin-top:0 !important; } .sm-header .sm-brand { align-self:center !important; } }
 .hero-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; }
 @media (min-width: 1024px) { .hero-inner .hero-left { flex: 1 1 0; min-width: 0; } }
 .hero-logo { flex: 0 0 auto; }
@@ -1633,7 +1641,7 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 <!-- NAV -->
 <header class="sm-header">
   <div class="sm-bar">
-    <a class="sm-brand" href="index.html" aria-label="Sound Moving Northwest home"><img class="sm-badge" src="images/logo-badge-180.png" srcset="images/logo-badge-120.png 120w, images/logo-badge-180.png 180w, images/logo-badge-240.png 240w, images/logo-badge-360.png 360w" sizes="(min-width:1440px) 11vw, (min-width:720px) 104px, 72px" alt="" width="180" height="146"><span class="sm-wm"><span class="sm-wm-1">Sound Moving</span><span class="sm-wm-2">Northwest</span></span></a>
+    <a class="sm-brand" href="index.html" aria-label="Sound Moving Northwest home"><img class="sm-badge" src="images/logo-badge-180.png" srcset="images/logo-badge-120.png 120w, images/logo-badge-180.png 180w, images/logo-badge-240.png 240w, images/logo-badge-360.png 360w" sizes="(min-width:1440px) 109px, (min-width:720px) 89px, 64px" alt="" width="180" height="146"><span class="sm-wm"><span class="sm-wm-1">Sound Moving</span><span class="sm-wm-2">Northwest</span></span></a>
     <nav class="sm-panel" id="smPanel" aria-label="Main">
       <div class="sm-dd">
         <button type="button" class="sm-dd-btn" aria-expanded="false">About Us</button>
