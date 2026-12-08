@@ -721,3 +721,8 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
   #top .hero-panel .hp-list li { font-size:max(15px, 0.96vw) !important; }
   #top .hero-panel .hp-tick { width:max(16px,1.11vw) !important; height:max(16px,1.11vw) !important; }
 }
+
+/* Round 8: NORTHWEST 1% smaller */
+.sm-header .sm-brand .sm-wm-2 { font-size:14.85px !important; }
+@media (min-width:720px) { .sm-header .sm-brand .sm-wm-2 { font-size:21.78px !important; } }
+@media (min-width:1440px) { .sm-header .sm-brand .sm-wm-2 { font-size:2.426vw !important; } }
