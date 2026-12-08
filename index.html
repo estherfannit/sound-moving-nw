@@ -1716,6 +1716,25 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 
 /* Round 6: NORTHWEST in Oswald Medium, closer to the client image */
 .sm-header .sm-brand .sm-wm-2 { font-weight:500 !important; }
+
+/* Round 7: homepage hero copy, buttons and stats card 5% bigger */
+@media (min-width:1024px) {
+  #top.hero h1 { font-size:max(44px, 3.36vw) !important; margin:0 0 1.52vw !important; }
+  #top.hero .hero-sub { font-size:max(17px, 1.07vw) !important; max-width:max(420px, 26.78vw) !important; margin:0 0 1.89vw !important; }
+  #top.hero .hero-btns-left { gap:max(13px, 0.99vw) !important; }
+  #top.hero .hero-btns-left a { height:max(50px, 2.81vw) !important; padding:0 max(23px, 1.43vw) !important; font-size:max(16px, 1vw) !important; }
+  #top .hero-panel { flex:0 0 max(315px, 17.32vw) !important; width:max(315px, 17.32vw) !important; padding:max(21px,1.43vw) max(21px,1.37vw) max(19px,1.26vw) !important; }
+  #top .hero-panel .hp-top { padding-bottom:max(8px,0.42vw) !important; }
+  #top .hero-panel .hp-star svg { width:max(20px,1.43vw) !important; height:max(20px,1.43vw) !important; }
+  #top .hero-panel .hp-big { font-size:max(34px, 2.36vw) !important; }
+  #top .hero-panel .hp-sub { font-size:max(13px, 0.82vw) !important; }
+  #top .hero-panel .hp-grid > div { padding:max(6px,0.37vw) 0.27vw max(7px,0.42vw) !important; }
+  #top .hero-panel .hp-grid strong { font-size:max(25px, 1.83vw) !important; }
+  #top .hero-panel .hp-grid span { font-size:max(13px, 0.78vw) !important; }
+  #top .hero-panel .hp-list { gap:max(6px,0.42vw) !important; padding-top:max(10px,0.84vw) !important; }
+  #top .hero-panel .hp-list li { font-size:max(15px, 0.96vw) !important; }
+  #top .hero-panel .hp-tick { width:max(16px,1.11vw) !important; height:max(16px,1.11vw) !important; }
+}
 .hero-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; }
 @media (min-width: 1024px) { .hero-inner .hero-left { flex: 1 1 0; min-width: 0; } }
 .hero-logo { flex: 0 0 auto; }
