@@ -665,3 +665,37 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
   #top .hero-panel .hp-list li { font-size:max(13px, 0.75vw) !important; }
   #top .hero-panel .hp-tick { width:max(14px,0.88vw) !important; height:max(14px,0.88vw) !important; }
 }
+
+/* ===== Round 5: hero and nav 15% smaller than the mockup scale; logo about 15% smaller ===== */
+@media (min-width:720px) {
+  .sm-bar { height:84px; }
+  .sm-header .sm-brand img.sm-badge { width:116px !important; margin-top:2px; }
+  .sm-panel { max-height:calc(100vh - 89px); }
+}
+@media (min-width:1440px) {
+  .sm-header .sm-bar { height:6.9vw; }
+  .sm-header .sm-brand img.sm-badge { width:9.4vw !important; margin-top:0.2vw !important; }
+  .sm-header .sm-brand .sm-wm { height:4.4vw; }
+  .sm-header .sm-panel > a:not(.sm-btn), .sm-header .sm-dd-btn { font-size:max(15px, 0.95vw) !important; }
+  .sm-header .sm-bar nav.sm-panel { gap:2.25vw !important; }
+  .sm-header .sm-dd-btn::after { width:max(6px,0.36vw) !important; height:max(6px,0.36vw) !important; }
+  .sm-header .sm-btn-sm { height:max(44px, 2.64vw); padding:0 1.43vw; font-size:max(15px, 0.95vw); }
+}
+@media (min-width:1024px) {
+  #top.hero { min-height:calc(100vh - 6.9vw) !important; }
+  #top.hero h1 { font-size:max(42px, 3.2vw) !important; margin:0 0 1.45vw !important; }
+  #top.hero .hero-sub { font-size:max(16px, 1.02vw) !important; max-width:max(400px, 25.5vw) !important; margin:0 0 1.8vw !important; }
+  #top.hero .hero-btns-left { gap:max(12px, 0.94vw) !important; }
+  #top.hero .hero-btns-left a { height:max(48px, 2.68vw) !important; padding:0 max(22px, 1.36vw) !important; font-size:max(15px, 0.95vw) !important; }
+  #top .hero-panel { flex:0 0 max(300px, 16.5vw) !important; width:max(300px, 16.5vw) !important; padding:max(20px,1.36vw) max(20px,1.3vw) max(18px,1.2vw) !important; }
+  #top .hero-panel .hp-top { padding-bottom:max(8px,0.4vw) !important; }
+  #top .hero-panel .hp-star svg { width:max(19px,1.36vw) !important; height:max(19px,1.36vw) !important; }
+  #top .hero-panel .hp-big { font-size:max(32px, 2.25vw) !important; }
+  #top .hero-panel .hp-sub { font-size:max(12px, 0.78vw) !important; }
+  #top .hero-panel .hp-grid > div { padding:max(6px,0.35vw) 0.26vw max(7px,0.4vw) !important; }
+  #top .hero-panel .hp-grid strong { font-size:max(24px, 1.74vw) !important; }
+  #top .hero-panel .hp-grid span { font-size:max(12px, 0.74vw) !important; }
+  #top .hero-panel .hp-list { gap:max(6px,0.4vw) !important; padding-top:max(10px,0.8vw) !important; }
+  #top .hero-panel .hp-list li { font-size:max(14px, 0.91vw) !important; }
+  #top .hero-panel .hp-tick { width:max(15px,1.06vw) !important; height:max(15px,1.06vw) !important; }
+}
