@@ -1646,6 +1646,39 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 /* Footer: "Mailing address" styled like the other footer headings */
 .sm-footer .sm-corp-label { font:800 15px/1.2 var(--sm-head) !important; text-transform:uppercase; letter-spacing:.06em; color:var(--sm-navy) !important; opacity:1 !important; margin:0 0 6px !important; }
 @media (max-width:579px) { .sm-header .sm-brand .sm-wm { display:none !important; } }
+
+/* ===== Round 4: everything except name and logo 30% smaller; name slightly smaller ===== */
+.sm-header .sm-brand .sm-wm-1 { font-size:19px !important; }
+.sm-header .sm-brand .sm-wm-2 { font-size:15px !important; }
+@media (min-width:720px) {
+  .sm-header .sm-brand .sm-wm-1 { font-size:27px !important; }
+  .sm-header .sm-brand .sm-wm-2 { font-size:22px !important; }
+  .sm-header .sm-brand .sm-wm-2::before, .sm-header .sm-brand .sm-wm-2::after { width:22px; }
+}
+@media (min-width:1440px) {
+  .sm-header .sm-brand .sm-wm-1 { font-size:3.15vw !important; }
+  .sm-header .sm-brand .sm-wm-2 { font-size:2.45vw !important; }
+  .sm-header .sm-brand .sm-wm-2::before, .sm-header .sm-brand .sm-wm-2::after { width:3.5vw; }
+  .sm-header .sm-brand .sm-wm { height:4.6vw; }
+  .sm-header .sm-panel > a:not(.sm-btn), .sm-header .sm-dd-btn { font-size:max(14px, 0.78vw) !important; }
+  .sm-header .sm-bar nav.sm-panel { gap:1.9vw !important; }
+  .sm-header .sm-btn-sm { height:max(40px, 2.17vw); padding:0 1.18vw; font-size:max(14px, 0.78vw); }
+}
+@media (min-width:1024px) {
+  #top.hero h1 { font-size:max(37px, 2.64vw) !important; margin:0 0 1.2vw !important; }
+  #top.hero .hero-sub { font-size:max(15px, 0.84vw) !important; max-width:max(360px, 21vw) !important; margin:0 0 1.5vw !important; }
+  #top.hero .hero-btns-left { gap:max(11px, 0.77vw) !important; }
+  #top.hero .hero-btns-left a { height:max(44px, 2.2vw) !important; padding:0 max(18px, 1.12vw) !important; font-size:max(14px, 0.78vw) !important; }
+  #top .hero-panel { flex:0 0 max(270px, 13.6vw) !important; width:max(270px, 13.6vw) !important; padding:max(17px,1.12vw) max(17px,1.07vw) max(15px,0.98vw) !important; }
+  #top .hero-panel .hp-star svg { width:max(17px,1.12vw) !important; height:max(17px,1.12vw) !important; }
+  #top .hero-panel .hp-big { font-size:max(28px, 1.86vw) !important; }
+  #top .hero-panel .hp-sub { font-size:max(12px, 0.65vw) !important; }
+  #top .hero-panel .hp-grid strong { font-size:max(21px, 1.44vw) !important; }
+  #top .hero-panel .hp-grid span { font-size:max(12px, 0.62vw) !important; }
+  #top .hero-panel .hp-list { gap:max(5px,0.32vw) !important; padding-top:max(9px,0.65vw) !important; }
+  #top .hero-panel .hp-list li { font-size:max(13px, 0.75vw) !important; }
+  #top .hero-panel .hp-tick { width:max(14px,0.88vw) !important; height:max(14px,0.88vw) !important; }
+}
 .hero-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 40px; }
 @media (min-width: 1024px) { .hero-inner .hero-left { flex: 1 1 0; min-width: 0; } }
 .hero-logo { flex: 0 0 auto; }
