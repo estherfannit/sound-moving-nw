@@ -699,3 +699,6 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
   #top .hero-panel .hp-list li { font-size:max(14px, 0.91vw) !important; }
   #top .hero-panel .hp-tick { width:max(15px,1.06vw) !important; height:max(15px,1.06vw) !important; }
 }
+
+/* Round 6: NORTHWEST in Oswald Medium, closer to the client image */
+.sm-header .sm-brand .sm-wm-2 { font-weight:500 !important; }
