@@ -726,3 +726,7 @@ body .page-header .label, body .quote-hero .label { font-size:12px !important; }
 .sm-header .sm-brand .sm-wm-2 { font-size:13.5px !important; }
 @media (min-width:720px) { .sm-header .sm-brand .sm-wm-2 { font-size:19.8px !important; } }
 @media (min-width:1440px) { .sm-header .sm-brand .sm-wm-2 { font-size:2.2vw !important; } }
+
+/* Round 9: crisper hero photo (AI-upscaled source, sharp copies for retina, tablet and phone) */
+#top.hero { background-image:url('images/hero-home-2000.webp') !important; background-image:-webkit-image-set(url('images/hero-home-2000.webp') 1x, url('images/hero-home-3200.webp') 2x) !important; background-image:image-set(url('images/hero-home-2000.webp') 1x, url('images/hero-home-3200.webp') 2x) !important; }
+@media (max-width:900px) { #top.hero { background-image:url('images/hero-home-m.webp') !important; } }
